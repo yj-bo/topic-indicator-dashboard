@@ -1,0 +1,12 @@
+[
+  {"id":"fx","name":"人民币汇率","metrics":[["fx-usd-cny","美元兑人民币（纽约中午）","daily","人民币/美元","series","美联储 H.10","https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm","纽约中午报价，不是人民币中间价或在岸收盘。"],["fx-settlement","银行结售汇","monthly","亿美元","linked","国家外汇管理局","https://www.safe.gov.cn/","银行结汇与售汇分别观察，不等同于跨境收付款。"]]},
+  {"id":"freight","name":"海运费与 FFA","metrics":[["freight-baltic","海岬型航线指数","daily","美元/吨","linked","波罗的海交易所","https://www.balticexchange.com/en/data-services/market-information0/indices.html","航线现货指数、FFA 结算和船舶收益不可混用。"]]},
+  {"id":"coking","name":"焦煤","metrics":[["coking-customs","焦煤进口","monthly","万吨","linked","中国海关统计","https://stats.customs.gov.cn/","以进口品类和统计月份为准。"]]},
+  {"id":"thermal","name":"动力煤","metrics":[["thermal-iea","动力煤供给与贸易","annual","万吨","linked","国际能源署","https://www.iea.org/topics/coal","年度供需和贸易口径与月度海关口径分列。"]]},
+  {"id":"ore","name":"铁矿","metrics":[["ore-import","铁矿石进口","monthly","万吨","linked","中国海关统计","https://stats.customs.gov.cn/","以海关进口统计为准，不等同于实时到港。"]]},
+  {"id":"fiscal","name":"财政传导","metrics":[["fiscal-spending","中国财政收支","monthly","亿元","linked","财政部","https://gks.mof.gov.cn/tongjishuju/","当月与累计口径分列，财政支出不是实物工作量。"]]},
+  {"id":"metals","name":"金银","metrics":[["metals-gold","中国黄金储备","monthly","万盎司","linked","国家外汇管理局","https://www.safe.gov.cn/","金衡盎司库存和计价变动分列。"],["metals-silver","白银期货库存","daily","千克","linked","上海期货交易所","https://www.shfe.com.cn/","仓单只代表交易所注册库存，不是全社会库存。"]]},
+  {"id":"equity","name":"股指期货","metrics":[["equity-ic","IC 合约收盘和持仓","daily","点/手","linked","中国金融期货交易所","https://www.cffex.com.cn/","逐合约查看；收盘和结算价不可混用。"]]},
+  {"id":"bonds","name":"中国国债","metrics":[["bonds-omo","隔夜逆回购量与政策利率","daily","亿元/%","linked","中国人民银行","https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/index.html","固定利率隔夜操作和其他期限操作分列。"]]},
+  {"id":"ust","name":"美国国债","metrics":[["ust-10y","美国 10 年期国债收益率","daily","%","series","美国财政部","https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve","名义平价收益率，不是某只债券成交价。"],["ust-10y-real","美国 10 年期国债实际收益率","daily","%","series","美国财政部","https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve","实际平价收益率，按美国财政部 TIPS 曲线定义。"]]}
+]

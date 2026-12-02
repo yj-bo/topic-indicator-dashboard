@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="宏观与商品公共数据看板，追踪指标和原始来源。"><title>专题研究 · 指标看板</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><header class="mast"><div class="wrap top"><span class="mark">研</span><div><strong>专题研究</strong><small>公开数据看板</small></div><span class="project">公开版</span></div></header>
+<main class="wrap"><section class="hero"><p class="kicker">RESEARCH MONITOR</p><h1>研究指标看板</h1><p>按专题查走势、原始来源和更新缺口。只展示已接入的公开原始数据。</p><div class="stats" id="stats" aria-live="polite"></div></section>
+<div class="callout" id="scope"></div>
+<section class="workspace" aria-label="指标浏览"><aside class="sidebar"><h2>专题目录</h2><div id="topics"></div></aside><div class="panel"><div class="controls"><label for="search">搜索指标<input id="search" placeholder="例如：汇率、国债、库存"></label><label for="status">数据状态<select id="status"><option value="all">全部</option><option value="observed">有观测数据</option><option value="missing">仅原站入口</option></select></label><label for="range">走势图范围<select id="range"><option value="recent">最近 60 个观测</option><option value="year">近一年（每月最后观测）</option><option value="full">全部历史（每月最后观测）</option></select></label></div><div class="panel-title"><h2 id="heading">全部指标</h2><span id="total"></span></div><div id="items" aria-live="polite"><p>正在读取指标…</p></div></div></section>
+<section class="maintenance"><h2>数据下载与口径</h2><p>下载当前筛选范围内的全部已接入观测。空缺不填零；每个指标有独立的观测日期。历史数据可被来源修订，不等同于实时交易行情。</p><div class="actions"><button id="export">导出筛选结果 CSV</button></div><p id="result" role="status"></p></section>
+</main><footer class="wrap">专题研究 · 公开数据 <span id="build"></span></footer></body></html>
