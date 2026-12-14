@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="C3运费与南大西洋空放船周度对比和专题更新操作说明。"><title>C3运费｜船货周度追踪与历史双轴图</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;background:#f4f6f5;color:#193c32}*{box-sizing:border-box}body{margin:0;line-height:1.65}main{max-width:960px;margin:auto;padding:28px 18px 58px}a{color:#075d46}header{background:#123c32;color:white;padding:26px 18px}header>div{max-width:960px;margin:auto}header a{color:#def2e8}h1{font-size:clamp(26px,5vw,38px);margin:6px 0}h2{margin-top:8px}section{background:white;padding:22px 24px;border:1px solid #d8e3dc;border-radius:12px;margin:18px 0}.sub{color:#5e776d;font-size:14px}.chart{width:100%;height:auto;display:block;background:#fff;border-radius:8px}.legend{display:flex;gap:22px;flex-wrap:wrap;font-size:14px}.tag{display:inline-flex;align-items:center;gap:7px}.dot{width:13px;height:3px;background:currentColor}.gold{color:#ae681a}.teal{color:#007b67}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:600px;font-size:14px}td,th{border-bottom:1px solid #dce7e0;padding:9px;text-align:left}th{color:#275747}code{background:#edf2ed;padding:1px 4px}ol li{margin:8px 0}.warn{padding:12px 14px;border-left:3px solid #be8e45;background:#faf7f0}.back{font-size:14px}
+</style></head><body><header><div><a class="back" href="index.html">← 返回专题指标看板</a><h1>C3运费与空放船：每周追踪说明</h1><div>海运费与FFA专题 · 历史试验图和操作清单 · 2026年12月14日</div></div></header>
+<main>
+<section><h2>结论先行</h2><p><strong>C3是每天重新评估的标准航次现货参考价，不是过去数日的成交量加权平均价。</strong> Baltic Exchange依据独立经纪商的当日报价评估和市场成交信息形成C3；C3标准航次为图巴朗至青岛、17万吨铁矿、评估日起20—30天装期，单位美元/吨。经纪商有效报价一般等权算术平均。C3月度FFA结算通常取当月每日C3评估的算术平均，属于另一种口径。</p><p class="sub">来源：<a href="https://www.balticexchange.com/en/data-services/methodology.html" target="_blank" rel="noopener">Baltic Exchange定价方法</a>；<a href="https://www.balticexchange.com/en/data-services/market-information0/indices.html" target="_blank" rel="noopener">C3和5TC指标口径</a>。注意单票成交价、日度评估价与月度FFA价格不可混用。</p></section>
+<section><h2>南大西洋空放船 vs C3日度评估（历史快照）</h2><p>把同一天的南大西洋空放船数量（左轴，艘）与C3当日美元/吨评估价（右轴）放在同一时间轴。以下是报告底稿已核验的<strong>4个离散快照</strong>，不是连续日度数据，也不是自动实时更新图。</p>
+<div class="legend"><span class="tag teal"><span class="dot"></span>南大西洋空放船（左轴，艘）</span><span class="tag gold"><span class="dot"></span>C3运费（右轴，美元/吨）</span></div>
+<svg class="chart" role="img" aria-label="2026年10月30日到11月27日，四个离散日的空放船和C3运费双轴图。空放船分别69、79、56、46艘，C3分别36.80、36.52、35.04、35.423美元每吨。" viewBox="0 0 820 370">
+<rect x="0" y="0" width="820" height="370" fill="white"/>
+<g stroke="#e4ece7" stroke-width="1"><line x1="90" y1="55" x2="723" y2="55"/><line x1="90" y1="125" x2="723" y2="125"/><line x1="90" y1="195" x2="723" y2="195"/><line x1="90" y1="265" x2="723" y2="265"/></g>
+<g font-size="15" fill="#397663" text-anchor="end"><text x="78" y="60">90</text><text x="78" y="130">70</text><text x="78" y="200">50</text><text x="78" y="270">30</text></g>
+<g font-size="15" fill="#ae681a"><text x="733" y="60">38</text><text x="733" y="130">37</text><text x="733" y="200">36</text><text x="733" y="270">35</text></g>
+<polyline points="130,128.5 314,93.5 499,174 684,209" fill="none" stroke="#007b67" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="130,139 314,158.6 499,262.2 684,235.4" fill="none" stroke="#ae681a" stroke-width="3.5" stroke-linejoin="round"/>
+<g fill="#007b67" stroke="white" stroke-width="2"><circle cx="130" cy="128.5" r="5.5"/><circle cx="314" cy="93.5" r="5.5"/><circle cx="499" cy="174" r="5.5"/><circle cx="684" cy="209" r="5.5"/></g>
+<g fill="#ae681a" stroke="white" stroke-width="2"><circle cx="130" cy="139" r="5.5"/><circle cx="314" cy="158.6" r="5.5"/><circle cx="499" cy="262.2" r="5.5"/><circle cx="684" cy="235.4" r="5.5"/></g>
+<g font-size="15" fill="#415e53" text-anchor="middle"><text x="130" y="301">10/30</text><text x="314" y="301">11/09</text><text x="499" y="301">11/16</text><text x="684" y="301">11/27</text></g>
+<g font-size="13" fill="#397663" text-anchor="middle"><text x="130" y="116">69</text><text x="314" y="80">79</text><text x="499" y="161">56</text><text x="684" y="196">46</text></g>
+<g font-size="13" fill="#ae681a" text-anchor="middle"><text x="130" y="157">36.80</text><text x="314" y="178">36.52</text><text x="499" y="281">35.04</text><text x="684" y="253">35.423</text></g>
+<text x="90" y="28" font-size="14" fill="#007b67">区域空放船（艘）</text><text x="723" y="28" text-anchor="end" font-size="14" fill="#ae681a">C3（美元/吨）</text>
+</svg>
+<div class="tablewrap"><table><thead><tr><th>观察日</th><th>空放船（艘）</th><th>C3（美元/吨）</th><th>40天船货预计缺口（艘当量）</th></tr></thead><tbody><tr><td>2026-10-30</td><td>69</td><td>36.80</td><td>9</td></tr><tr><td>2026-11-09</td><td>79</td><td>36.52</td><td>48</td></tr><tr><td>2026-11-16</td><td>56</td><td>35.04</td><td>73</td></tr><tr><td>2026-11-27</td><td>46</td><td>35.423</td><td>67</td></tr></tbody></table></div>
+<p class="warn"><strong>重要反例：</strong>11月9日到16日，空放船从79减到56艘，运费也从36.52降到35.04美元/吨；不能据此宣称空放船与C3有稳定负相关。四点不足以做有意义的相关性回测，40天预测缺口滚动窗口也不同。</p>
+<p class="sub">历史数据来源：本专题《C3_商品框架_数据与回测.xlsx》“周度船货实录”；Signal Ocean周报、Baltic/ FreightX同日评估。此图由已核验快照绘制，无未披露日期的插值。图中双轴刻度分别独立设定，判断方向时优先核对原始值。</p></section>
+<section><h2>每周操作：先看什么，再怎样改报告</h2><ol>
+<li><strong>先获取周报。</strong>打开<a href="https://www.thesignalgroup.com/weekly-reports" target="_blank" rel="noopener">Signal Group公开周报入口</a>，定位最新一周Dry Market Monitor；同时保存真实报告URL、周次、发布日期和图表数据快照日期。若周报未开放具体图表，明确标为“缺失／未披露”，不造数。</li>
+<li><strong>录入区域船位。</strong>记录南大西洋Capesize空放船（艘），说明统计区域、观察日、船型；同样记录其他有代表性的区域供给。</li>
+<li><strong>录入40天船货快照。</strong>记录未来40天预计货盘（票）、可用船（艘）、预计缺口（货盘减船）和覆盖率（船/货）。注意这些为预测，并非已确认成交；不得与20—30天C3标准装期直接等同。</li>
+<li><strong>同日价格对齐。</strong>填入与船位同观察日期的Baltic C3和C5日度评估价（美元/吨），真实成交另外一列；补充VLSFO燃油（美元/吨燃油）、港口拥堵和装期信息。不能用某个月均价代替单日C3。</li>
+<li><strong>检验价格关系。</strong>先画同日双轴图，再画空放船领先1周、2周对C3周变动的散点图，至少积累30个以上周度观测并分季节。结合C5、燃油、询盘强弱、实际装期，不能凭简单相关性下因果结论。</li>
+<li><strong>修订专题结论。</strong>只有当连续几周同装期可用船持续减少、船货覆盖率下降且可比实际成交涨价时，才提高短期看涨置信度；如区域空船收缩但成交仍跌，应说明需求端、已配船与成本等反证。把版本修订、来源和日期记在报告第一页，不直接修改未核实的历史数据。</li></ol>
+<p class="sub">此指南是手工周度追踪规则和历史样本图；当前看板尚未自动拉取Signal周报全文或修改PDF，更新需明确执行并复核来源。</p></section>
+<section><h2>进一步需要的源数据</h2><p>完整日度或周度C3—空船相关性研究，需要连续可比较的区域空船／同装期可用船数据。公开周报不保证每周披露每个字段；样本不足时仅呈示离散配对，不输出“预测上涨概率”。</p><p>原始入口：<a href="https://www.thesignalgroup.com/weekly-reports" target="_blank" rel="noopener">Signal Group周报</a> · <a href="https://www.balticexchange.com/en/data-services/methodology.html" target="_blank" rel="noopener">Baltic Exchange方法</a></p></section>
+</main></body></html>
