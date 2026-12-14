@@ -6,12 +6,13 @@ from urllib.parse import urlsplit
 
 root = Path(__file__).resolve().parents[1]
 site = root/'docs'
-assert {p.name for p in site.iterdir()} == {'index.html', 'app.js', 'style.css', 'catalog.json', '.nojekyll'}
+assert {p.name for p in site.iterdir()} == {'index.html', 'app.js', 'style.css', 'catalog.json', '.nojekyll', 'c3-weekly.html'}
 doc = json.loads((site/'catalog.json').read_text())
 topics = json.loads((root/'scripts/public-topics.json').read_text())
 assert doc['topics'] == topics
 assert set(doc) == {'revised','topics','series'}
 assert len(topics) == 10
+assert {m[0] for t in topics if t['id']=='freight' for m in t['metrics']} >= set(["freight-baltic","freight-signal-weekly","freight-c3-forward-gap","freight-c3-coverage","freight-atlantic-ballast","freight-c3-c5","freight-west-africa-flows","freight-c3-laycan","freight-c3-brazil","freight-c3-tce","freight-c3-fixture","freight-c3-delivery","freight-c3-morebaya","freight-c3-idle"])
 ids = []
 for topic in topics:
     assert set(topic) == {'id','name','metrics'}

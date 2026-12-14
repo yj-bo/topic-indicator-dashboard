@@ -20,7 +20,7 @@ const promise=vm.runInNewContext(program,{document,URL:U,Blob:B,fetch:async (url
 (async()=>{
 await promise;
 assert.equal(els.topics.children.length,11);
-assert.equal(els.items.children.length,13);
+assert.equal(els.items.children.length,d.topics.reduce((n,t)=>n+t.metrics.length,0));
 els.status.value='observed';els.status.onchange();
 assert.equal(els.items.children.length,3);
 els.search.value='实际收益率';els.search.oninput();

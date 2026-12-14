@@ -1,12 +1,322 @@
 [
-  {"id":"fx","name":"人民币汇率","metrics":[["fx-usd-cny","美元兑人民币（纽约中午）","daily","人民币/美元","series","美联储 H.10","https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm","纽约中午报价，不是人民币中间价或在岸收盘。"],["fx-settlement","银行结售汇","monthly","亿美元","linked","国家外汇管理局","https://www.safe.gov.cn/","银行结汇与售汇分别观察，不等同于跨境收付款。"]]},
-  {"id":"freight","name":"海运费与 FFA","metrics":[["freight-baltic","海岬型航线指数","daily","美元/吨","linked","波罗的海交易所","https://www.balticexchange.com/en/data-services/market-information0/indices.html","航线现货指数、FFA 结算和船舶收益不可混用。"]]},
-  {"id":"coking","name":"焦煤","metrics":[["coking-customs","焦煤进口","monthly","万吨","linked","中国海关统计","https://stats.customs.gov.cn/","以进口品类和统计月份为准。"]]},
-  {"id":"thermal","name":"动力煤","metrics":[["thermal-iea","动力煤供给与贸易","annual","万吨","linked","国际能源署","https://www.iea.org/topics/coal","年度供需和贸易口径与月度海关口径分列。"]]},
-  {"id":"ore","name":"铁矿","metrics":[["ore-import","铁矿石进口","monthly","万吨","linked","中国海关统计","https://stats.customs.gov.cn/","以海关进口统计为准，不等同于实时到港。"]]},
-  {"id":"fiscal","name":"财政传导","metrics":[["fiscal-spending","中国财政收支","monthly","亿元","linked","财政部","https://gks.mof.gov.cn/tongjishuju/","当月与累计口径分列，财政支出不是实物工作量。"]]},
-  {"id":"metals","name":"金银","metrics":[["metals-gold","中国黄金储备","monthly","万盎司","linked","国家外汇管理局","https://www.safe.gov.cn/","金衡盎司库存和计价变动分列。"],["metals-silver","白银期货库存","daily","千克","linked","上海期货交易所","https://www.shfe.com.cn/","仓单只代表交易所注册库存，不是全社会库存。"]]},
-  {"id":"equity","name":"股指期货","metrics":[["equity-ic","IC 合约收盘和持仓","daily","点/手","linked","中国金融期货交易所","https://www.cffex.com.cn/","逐合约查看；收盘和结算价不可混用。"]]},
-  {"id":"bonds","name":"中国国债","metrics":[["bonds-omo","隔夜逆回购量与政策利率","daily","亿元/%","linked","中国人民银行","https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/index.html","固定利率隔夜操作和其他期限操作分列。"]]},
-  {"id":"ust","name":"美国国债","metrics":[["ust-10y","美国 10 年期国债收益率","daily","%","series","美国财政部","https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve","名义平价收益率，不是某只债券成交价。"],["ust-10y-real","美国 10 年期国债实际收益率","daily","%","series","美国财政部","https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve","实际平价收益率，按美国财政部 TIPS 曲线定义。"]]}
+  {
+    "id": "fx",
+    "name": "人民币汇率",
+    "metrics": [
+      [
+        "fx-usd-cny",
+        "美元兑人民币（纽约中午）",
+        "daily",
+        "人民币/美元",
+        "series",
+        "美联储 H.10",
+        "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+        "纽约中午报价，不是人民币中间价或在岸收盘。"
+      ],
+      [
+        "fx-settlement",
+        "银行结售汇",
+        "monthly",
+        "亿美元",
+        "linked",
+        "国家外汇管理局",
+        "https://www.safe.gov.cn/",
+        "银行结汇与售汇分别观察，不等同于跨境收付款。"
+      ]
+    ]
+  },
+  {
+    "id": "freight",
+    "name": "海运费与 FFA",
+    "metrics": [
+      [
+        "freight-baltic",
+        "海岬型航线指数",
+        "daily",
+        "美元/吨",
+        "linked",
+        "波罗的海交易所",
+        "https://www.balticexchange.com/en/data-services/market-information0/indices.html",
+        "航线现货指数、FFA 结算和船舶收益不可混用。"
+      ],
+      [
+        "freight-signal-weekly",
+        "Signal Ocean干散货公开周报",
+        "weekly",
+        "期",
+        "linked",
+        "Signal Group Weekly Dry Market Monitor",
+        "https://www.thesignalgroup.com/weekly-market-monitor/weekly-dry-market-monitor-week-49-2026",
+        "每周检查最新公开周报，保存原文链接、发布日期与统计快照日；用于复核C3报告，不应将入口视为已自动更新数据。"
+      ],
+      [
+        "freight-c3-forward-gap",
+        "巴西C3未来40天船货预计缺口",
+        "weekly",
+        "艘当量",
+        "linked",
+        "Signal Ocean公开周报",
+        "https://www.thesignalgroup.com/weekly-market-monitor/weekly-dry-market-monitor-week-49-2026",
+        "同时记录预计货盘与可用船；同一40天窗口计算预计缺口，不等同标准20—30天装期的实际缺船。"
+      ],
+      [
+        "freight-c3-coverage",
+        "巴西C3未来40天船货覆盖率",
+        "weekly",
+        "%",
+        "linked",
+        "Signal Ocean公开周报",
+        "https://www.thesignalgroup.com/weekly-market-monitor/weekly-dry-market-monitor-week-49-2026",
+        "同一报告快照计算覆盖率=预计可用船/预计货盘×100%；仅在有原值时更新，缺失不填零。"
+      ],
+      [
+        "freight-atlantic-ballast",
+        "南大西洋海岬型空放船位",
+        "weekly",
+        "艘",
+        "linked",
+        "Signal Ocean公开周报",
+        "https://www.thesignalgroup.com/weekly-market-monitor/weekly-dry-market-monitor-week-49-2026",
+        "记录AIS快照日、区域范围和船型，区分区域空放船与特定装期可承接巴西C3的船。"
+      ],
+      [
+        "freight-c3-c5",
+        "巴西C3与西澳C5运费价差",
+        "weekly",
+        "美元/吨",
+        "linked",
+        "Signal Ocean / Baltic Exchange",
+        "https://www.thesignalgroup.com/weekly-market-monitor/weekly-dry-market-monitor-week-49-2026",
+        "记录同日C3、C5现货评估价、实际成交和差额；与燃油及装期船货状况并列验证。"
+      ],
+      [
+        "freight-west-africa-flows",
+        "几内亚铝土矿与西芒杜铁矿装运",
+        "weekly",
+        "百万吨",
+        "linked",
+        "Signal Ocean公开周报",
+        "https://www.thesignalgroup.com/weekly-market-monitor/weekly-dry-market-monitor-week-49-2026",
+        "按铁矿与铝土矿拆分装货吨位、区域、时间与船型，区分所有船型的发运与Capesize吨海里。"
+      ],
+      [
+        "freight-c3-laycan",
+        "巴西20至30日装期的船货缺口",
+        "weekly",
+        "艘",
+        "linked",
+        "周度人工筛选",
+        "https://www.balticexchange.com/content/dam/balticexchange/consumer/documents/data-services/documentation/ocean-bulk-guides-policies/GMB.pdf#page=78",
+        "同一装期未配货折船数减可用船。需去重并剔除不可达及已订船。"
+      ],
+      [
+        "freight-c3-brazil",
+        "巴西铁矿发运",
+        "weekly",
+        "百万吨",
+        "linked",
+        "Signal Ocean",
+        "https://www.thesignalgroup.com/weekly-market-monitor/weekly-dry-market-monitor-week-49-2026",
+        "Cape与VLOC按装船周统计，分开全目的地与中国。"
+      ],
+      [
+        "freight-c3-tce",
+        "C3等效期租收益",
+        "weekly",
+        "美元/日",
+        "linked",
+        "Baltic及船用燃料报价",
+        "https://shipandbunker.com/prices/apac/sea/sg-sin-singapore",
+        "按同日C3扣除佣金、油费、港口费，再除完整周转日。"
+      ],
+      [
+        "freight-c3-fixture",
+        "图巴朗实际租船成交",
+        "weekly",
+        "美元/吨",
+        "linked",
+        "Baltic干散货周报",
+        "https://www.balticexchange.com/en/data-services/WeeklyRoundup/dry/news/2026/bulk-report-week-50.html",
+        "分别记录船型、金额、吨数、装期和发布日期。"
+      ],
+      [
+        "freight-c3-delivery",
+        "海岬型船队交付与拆解",
+        "monthly",
+        "艘",
+        "linked",
+        "IFCHOR GALBRAITHS",
+        "https://ifchorgalbraiths.com/reports/MDFC_2026-12-03_zXctpUkEElwAi6g%40.pdf#page=4",
+        "统计10万DWT及以上，分吨级，交船按月累计。"
+      ],
+      [
+        "freight-c3-morebaya",
+        "西芒杜出口与转运等待",
+        "weekly",
+        "百万吨",
+        "linked",
+        "Kpler",
+        "https://www.kpler.com/blog/simandou-iron-ore-heads-to-europe-for-the-first-time",
+        "按Morebaya实际离港，排除预测和目的地未定货。"
+      ],
+      [
+        "freight-c3-idle",
+        "港口等待与可用船日",
+        "weekly",
+        "天",
+        "linked",
+        "Signal Ocean",
+        "https://www.thesignalgroup.com/weekly-market-monitor/weekly-dry-market-monitor-week-49-2026",
+        "等待只计一次。区分航速、维修和封存。"
+      ]
+    ]
+  },
+  {
+    "id": "coking",
+    "name": "焦煤",
+    "metrics": [
+      [
+        "coking-customs",
+        "焦煤进口",
+        "monthly",
+        "万吨",
+        "linked",
+        "中国海关统计",
+        "https://stats.customs.gov.cn/",
+        "以进口品类和统计月份为准。"
+      ]
+    ]
+  },
+  {
+    "id": "thermal",
+    "name": "动力煤",
+    "metrics": [
+      [
+        "thermal-iea",
+        "动力煤供给与贸易",
+        "annual",
+        "万吨",
+        "linked",
+        "国际能源署",
+        "https://www.iea.org/topics/coal",
+        "年度供需和贸易口径与月度海关口径分列。"
+      ]
+    ]
+  },
+  {
+    "id": "ore",
+    "name": "铁矿",
+    "metrics": [
+      [
+        "ore-import",
+        "铁矿石进口",
+        "monthly",
+        "万吨",
+        "linked",
+        "中国海关统计",
+        "https://stats.customs.gov.cn/",
+        "以海关进口统计为准，不等同于实时到港。"
+      ]
+    ]
+  },
+  {
+    "id": "fiscal",
+    "name": "财政传导",
+    "metrics": [
+      [
+        "fiscal-spending",
+        "中国财政收支",
+        "monthly",
+        "亿元",
+        "linked",
+        "财政部",
+        "https://gks.mof.gov.cn/tongjishuju/",
+        "当月与累计口径分列，财政支出不是实物工作量。"
+      ]
+    ]
+  },
+  {
+    "id": "metals",
+    "name": "金银",
+    "metrics": [
+      [
+        "metals-gold",
+        "中国黄金储备",
+        "monthly",
+        "万盎司",
+        "linked",
+        "国家外汇管理局",
+        "https://www.safe.gov.cn/",
+        "金衡盎司库存和计价变动分列。"
+      ],
+      [
+        "metals-silver",
+        "白银期货库存",
+        "daily",
+        "千克",
+        "linked",
+        "上海期货交易所",
+        "https://www.shfe.com.cn/",
+        "仓单只代表交易所注册库存，不是全社会库存。"
+      ]
+    ]
+  },
+  {
+    "id": "equity",
+    "name": "股指期货",
+    "metrics": [
+      [
+        "equity-ic",
+        "IC 合约收盘和持仓",
+        "daily",
+        "点/手",
+        "linked",
+        "中国金融期货交易所",
+        "https://www.cffex.com.cn/",
+        "逐合约查看；收盘和结算价不可混用。"
+      ]
+    ]
+  },
+  {
+    "id": "bonds",
+    "name": "中国国债",
+    "metrics": [
+      [
+        "bonds-omo",
+        "隔夜逆回购量与政策利率",
+        "daily",
+        "亿元/%",
+        "linked",
+        "中国人民银行",
+        "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/index.html",
+        "固定利率隔夜操作和其他期限操作分列。"
+      ]
+    ]
+  },
+  {
+    "id": "ust",
+    "name": "美国国债",
+    "metrics": [
+      [
+        "ust-10y",
+        "美国 10 年期国债收益率",
+        "daily",
+        "%",
+        "series",
+        "美国财政部",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+        "名义平价收益率，不是某只债券成交价。"
+      ],
+      [
+        "ust-10y-real",
+        "美国 10 年期国债实际收益率",
+        "daily",
+        "%",
+        "series",
+        "美国财政部",
+        "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve",
+        "实际平价收益率，按美国财政部 TIPS 曲线定义。"
+      ]
+    ]
+  }
 ]
